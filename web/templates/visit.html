@@ -1,0 +1,2 @@
+{{define "page"}}{{template "apptop" .}}<div class="tools"><a href="/app/patients/{{.Bk.patient_id}}">Patient record</a>{{if .V.id}}<a class="btn ghost" href="/app/visit/{{.Bk.id}}/print">Print prescription</a>{{end}}</div>{{if not .Write}}<p class="notice">You are reading the notes of a doctor. Opening them is written into the access log of the patient.</p>{{end}}{{template "chart" .}}
+{{template "append" .}}{{end}}
